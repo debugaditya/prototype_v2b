@@ -1,0 +1,26 @@
+{
+  "app.js": {
+    "mtime": 1797338572.4655945,
+    "seen": 1797339067.5264153,
+    "ast_hash": "0831878815a76f34f6c74c93d0aa5e97",
+    "semantic_hash": ""
+  },
+  "styles.css": {
+    "mtime": 1797338547.0957284,
+    "seen": 1797339067.5264153,
+    "ast_hash": "cbbc08d525c0f840a9d22bbd010480cb",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797338560.9144466,
+    "seen": 1797339067.5264153,
+    "ast_hash": "8b0672dab3b1f96754e49bf045324944",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1797338109.3685791,
+    "seen": 1797339067.5264153,
+    "ast_hash": "16dfe60be32787cca1419d094e4ed8ba",
+    "semantic_hash": ""
+  }
+}
